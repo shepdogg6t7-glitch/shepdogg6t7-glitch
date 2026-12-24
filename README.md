@@ -24,6 +24,14 @@ I'm building hands-on experience in security operations, Linux security, network
 - Authored access control, incident response, and vendor risk policies; wrote 4 Python validators and 30 automated GitHub Actions tests.
 - Includes a hardening audit, incident response register, and a real Cisco Packet Tracer network/troubleshooting lab. The underlying Packet Tracer build is in [Lone-Star-Logistics-Network-Upgrade-Cisco-Packet-Tracer](https://github.com/shepdogg6t7-glitch/Lone-Star-Logistics-Network-Upgrade-Cisco-Packet-Tracer). Scope boundaries and simulated findings are documented.
 
+### HIPAA/GRC — Lone Star Occupational Health Clinic
+
+[Lone Star Occupational Health Clinic — HIPAA/GRC Portfolio](https://github.com/shepdogg6t7-glitch/lone-star-clinic-hipaa-grc) — A fictional 10-staff occupational health clinic portfolio with a risk register, an R-005 EHR downtime SOP, a tabletop, an R-003 access review, and an R-004 fax incident.
+
+- 10-risk register with HIPAA references, inherent likelihood/impact scoring, assumed controls, planned treatment, and owners.
+- Draft R-005 SOP: 10-minute downtime trigger, 0730 walk-in surge, paper forms, 2-hour acute / 12-hour routine reconciliation, second-person verification, form accountability, and six-month drills.
+- R-005 tabletop, R-003 access review, and R-004 fax incident artifacts; all documents are fictional portfolio examples.
+
 ### Linux, Networking, and GRC Labs
 
 [Linux Networking + GRC Hands-On Labs](https://github.com/shepdogg6t7-glitch/shep_linux-netsec-grc-labs) — Eight completed labs on a real Ubuntu/Debian WSL2 box, mapped to CompTIA Network+ objectives and CIS/NIST CSF 2.0/ISO 27001:2022.
